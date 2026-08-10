@@ -5,6 +5,20 @@ An exploratory mobile UX/UI reskin of [Paseo](https://github.com/getpaseo/paseo)
 > [!IMPORTANT]
 > This is an independent design concept, not an official Paseo distribution. The repository currently contains a visual preview and implementation brief, not a runnable application.
 
+## 프로젝트 소개
+
+**Paseo Distribution for general users**는 Paseo 오픈소스의 강력한 기능을 일반 사용자도 더 쉽고 편리하게 활용할 수 있도록 제품 경험을 재해석하고, 그 대중화 가능성을 함께 만들어 가는 커뮤니티 프로젝트입니다.
+
+이 프로젝트는 특정 개인의 완성품을 지향하지 않습니다. 다양한 배경의 기여자들이 디자인, 사용성, 접근성, 문서, 기능 아이디어와 구현을 자유롭게 제안하고 서로 수정·보완하면서 더 나은 배포판으로 발전시키는 열린 협업 공간을 지향합니다.
+
+- 개발 경험이 적은 사용자도 이해할 수 있는 명확한 인터페이스
+- 복잡한 코딩 에이전트 작업을 쉽게 파악할 수 있는 정보 구조
+- 모바일 환경에 적합한 접근성과 사용성
+- 기여자 간의 투명한 논의, 검토, 반복 개선
+- Paseo 생태계와 원본 오픈소스 라이선스에 대한 존중
+
+프로젝트의 배경과 기여 방향은 [한국어 프로젝트 비전](docs/PROJECT_VISION.ko.md)에서 자세히 확인할 수 있습니다.
+
 ## Calm Focus reskin
 
 ![Paseo Calm Focus mobile reskin](assets/paseo-calm-focus-reskin.png)
@@ -39,6 +53,8 @@ See [the design brief](docs/design-brief.md) for tokens, interaction principles,
 
 ## Attribution and licensing
 
-The concept was created with the public Paseo interface and repository as a structural reference. Paseo is distributed under the [GNU AGPL-3.0-or-later](https://github.com/getpaseo/paseo/blob/main/LICENSE). Any future integration of Paseo source code should preserve its license obligations and upstream notices.
+Original content authored in this repository is available under the [MIT License](LICENSE).
+
+The concept was created with the public Paseo interface and repository as a structural reference. Paseo itself is distributed under the [GNU AGPL-3.0-or-later](https://github.com/getpaseo/paseo/blob/main/LICENSE). The MIT license in this repository does not relicense Paseo code or other third-party material. Any future integration of upstream Paseo source code must preserve its applicable AGPL obligations and notices.
 
 Paseo and its logo belong to their respective owner. This repository does not claim official affiliation or endorsement.

@@ -21,6 +21,10 @@ An exploratory mobile UX/UI reskin of [Paseo](https://github.com/getpaseo/paseo)
 
 현재 단계에서 가장 좋은 기여는 큰 기능 추가보다 "처음 보는 사람이 바로 이해할 수 있는가"를 검증하는 일입니다. 화면 흐름, 문구, 접근성, 모바일 사용성, upstream Paseo와의 구현 연결 지점을 작게 제안해 주세요.
 
+## 작업 기록
+
+Paseo 워크스페이스에서 이어온 작업은 [작업 기록](docs/WORK_HISTORY.ko.md)에서 목적별로 확인할 수 있습니다. GitHub의 커밋 이력이 원본이며, 문서는 빠른 재개를 위한 분류 인덱스입니다.
+
 ## 프로젝트 소개
 
 **Paseo Distribution for general users**는 Paseo 오픈소스의 강력한 기능을 일반 사용자도 더 쉽고 편리하게 활용할 수 있도록 제품 경험을 재해석하고, 그 대중화 가능성을 함께 만들어 가는 커뮤니티 프로젝트입니다.

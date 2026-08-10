@@ -23,4 +23,5 @@
 - Never modify the same branch concurrently on both devices. Use separate device- or task-specific branches for parallel work, then integrate deliberately.
 - Windows A verified baseline: Paseo v0.3.1 daemon at `127.0.0.1:6767`, home `C:\\Users\\user\\.paseo`, `paseo.cmd` CLI, and Codex provider smoke test. MacBook B installation/workspace registration is a next-step setup task unless independently verified there.
 - Recently updated: `README.md` includes a `지금 여기` section explaining the current state, key files, and best contribution path.
+- Git history is summarized by work area in `docs/WORK_HISTORY.ko.md`; keep it aligned with intentional, user-facing milestones while Git remains the source of truth.
 - Next useful actions: on MacBook B, clone or fast-forward this branch, register the local checkout as a Paseo workspace, then validate the local daemon and a non-destructive Codex smoke test.

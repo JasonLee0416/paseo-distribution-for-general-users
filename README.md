@@ -1,5 +1,9 @@
 # Paseo Distribution for general users
 
+> **Upstream open-source project:** [getpaseo/paseo](https://github.com/getpaseo/paseo)
+>
+> 본 프로젝트는 Paseo 오픈소스를 업스트림으로 삼아, 일반 사용자에게 더 편리한 기능과 경험을 제공하는 방향으로 후속 연구·개선을 이어가는 비공식 커뮤니티 프로젝트입니다.
+
 An exploratory mobile UX/UI reskin of [Paseo](https://github.com/getpaseo/paseo), focused on making its coding-agent workflow feel more approachable to general users without changing its core capabilities.
 
 > [!IMPORTANT]
